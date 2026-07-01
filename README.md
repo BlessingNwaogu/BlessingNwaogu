@@ -21,7 +21,7 @@ I turn messy data into dashboards and decisions. Nearly 4 years building BI solu
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 
 ### 📌 Featured Projects
-- **[ChurnSight](#)** — End-to-end Power BI customer churn analytics project, from data modeling to branded reporting.
+- **[ChurnSight](https://github.com/BlessingNwaogu/E-commerce-ChurnSight)** — End-to-end Power BI customer churn analytics project, from data modeling to branded reporting.
 - **[Analysing-with-M.L](https://github.com/BlessingNwaogu/Analysing-with-M.L)** — Machine learning exploration and modeling.
 - **[Excel-Project](https://github.com/BlessingNwaogu/Excel-Project)** — Excel-based data analysis work.
 
